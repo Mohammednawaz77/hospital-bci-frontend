@@ -1,38 +1,156 @@
-.App {
+/* Sticky header */
+.app-header {
+  position: sticky;
+  top: 0;
+  background: #1a1a1a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  z-index: 1000;
+  border-bottom: 2px solid #333;
+}
+
+/* Title in header */
+.app-header h2 {
+  color: #fff;   /* ✅ white title */
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Global App background */
+body, .App {
+  background: #000;  /* ✅ full black background */
+  color: #fff;       /* white text by default */
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Menu */
+.menu-btn {
+  background: #333;
+  border: none;
+  color: white;
+  font-size: 20px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.dropdown {
+  position: absolute;
+  right: 20px;
+  top: 60px;
+  background: #222;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.dropdown button {
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dropdown button:hover {
+  background: #333;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+/* Dashboard */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #222;
+  padding: 15px;
+  border-radius: 12px;
+  color: #fff;
+}
+
+/* Brain State */
+.brain-state h3 {
+  font-size: 24px;
+  font-weight: bold;
   text-align: center;
+  color: #fff;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Left/Right table */
+.lr-table {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.lr-box {
+  flex: 1;
+  margin: 0 5px;
+  padding: 15px;
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 8px;
+  background: #333;
+  color: #fff;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.lr-box.left {
+  background: #28a745;
+}
+
+.lr-box.right {
+  background: #007bff;
+}
+
+/* Progress Bars */
+.progress {
+  background: #333;
+  border-radius: 8px;
+  height: 18px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  color: #fff;
+  font-size: 12px;
+  text-align: center;
+  line-height: 18px;
+  border-radius: 8px;
+  transition: width 0.5s ease;
+}
+
+.progress-bar.focus {
+  background: #28a745;
+}
+
+.progress-bar.stress {
+  background: #dc3545;
+}
+
+.progress-bar.health {
+  background: #17a2b8;
+}
+
+/* EEG signals */
+.signals {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  gap: 20px;
 }
